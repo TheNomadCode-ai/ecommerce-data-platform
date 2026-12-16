@@ -1,0 +1,36 @@
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# IDE and editor files
+.vscode/
+.idea/
+
+# Spark output and temporary files
+spark-warehouse/
+metastore_db/
+derby.log/
+checkpoints/
+
+# Generated datasets
+data/clean/
+data/dirty/
+data/quarantine/
+data/parquet/
+data/pyspark_output/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+src/data/parquet/
